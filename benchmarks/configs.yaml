@@ -1,0 +1,20 @@
+pretraining:
+  tp: 8
+  pp: 16
+  n_nodes: 1216
+  algo: dual_mip
+  schedule: 2024-11-04 18:00:00
+  arrival: 2024-11-04 22:00:00
+cluster:
+  start_time: 2024-11-04 08:00:00
+  end_time: 2024-11-05 00:00:00
+  gpu_per_node: 8
+  #margin: 25
+  margin: 30
+scheduler_args:
+  spread: 2
+  a: 0.5
+  b: 0.5
+  timeout: 10
+predictor:
+  conf: 99.9

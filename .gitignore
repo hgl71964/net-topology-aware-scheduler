@@ -1,0 +1,15 @@
+tmp/
+venv/
+82*/
+86*/
+88*/
+89*/
+90*/
+100*/
+lgb_cache*/
+cluster_data/4m/
+cluster_data/dataset/
+.ipynb_checkpoints/
+__pycache__/
+*egg-info/
+.ipynb_checkpoints/
